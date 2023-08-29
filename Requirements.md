@@ -3,6 +3,9 @@
 - work allocation assigned (mon)<br>
 - workload allocation planned (thur)<br>
 - employee's availability informed (wed)<br>
+- staff should not travel between routes<br>
+- planes do not stay grounded for more than 3 hrs<br>
+- employees need 12 hrs of rest after servicing for >10 hrs<br>
 ## Staffing Requirements<br>
 ### Airline Fleet<br>
 - 20 Boeing 737-8<br>
