@@ -4,6 +4,10 @@
 - workload allocation planned (thur)<br>
 - employee's availability informed (wed)<br>
 ## Staffing Requirements<br>
+### Airline Fleet<br>
+- 20 Boeing 737-8<br>
+- 10 Boeing 787-10<br>
+- 10 Airbus A350-900<br>
 ### Staffing on Boeing 737-8<br>
 - 1 chief stewardess/steward<br>
 - 2 leading stewardess/steward or lower<br>
