@@ -1,4 +1,4 @@
-# Project Introduction
+# Project Description
 
 Balancing an employee’s workload is always challenging and a sensitive topic in the workplace. With
 the ever desire to improve work-life balance and make the workplace environment more conducive
@@ -16,3 +16,5 @@ The administrative staff (usually the manager) should be able to visualise the m
 at any time up to one month earlier. Hence, the system is expected to provide an interactive and visual
 way for the administrative staff to visualise manpower availabilities, job assignments, and allocate
 jobs. Individual employee workload and availabilities should be able to be visualised at a glance.<br><br>
+
+# 
