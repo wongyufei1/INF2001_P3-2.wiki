@@ -1,4 +1,4 @@
-# Project Description
+## Project Description
 
 Balancing an employee’s workload is always challenging and a sensitive topic in the workplace. With
 the ever desire to improve work-life balance and make the workplace environment more conducive
